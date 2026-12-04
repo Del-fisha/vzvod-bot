@@ -338,7 +338,7 @@ public class ShiftQuickEditHandler {
                 rows.add(List.of(ib("Ещё…", PREFIX_EDIT_PARTNER_MORE + "|" + next)));
             }
             rows.add(List.of(ib("Отмена", PREFIX_EDIT_CANCEL)));
-            String intro = "Добавить напарника. Сначала ваше отделение, затем другое. Уже в смене не показываются.";
+            String intro = "Добавить напарника. Сначала ваше отделение, затем другое, затем без отделения, внутри — по фамилии. Уже в смене не показываются.";
             if (!anyPickable) {
                 String hint = resp.hasMore()
                         ? "На этой странице все уже в смене — нажмите «Ещё…» или выберите другое отделение."
